@@ -1,0 +1,73 @@
+body{text-align: center;
+font-family: Arial, sans-serif;
+margin:0;
+color:#ffffff;
+background-color: rgb(0, 0, 0);
+}
+
+.Introduction {
+    color: #ca1e1e;
+}
+.Introduction2{
+    color: #d90808;
+    margin: 10px 0;
+}
+
+.navbar1{
+    text-align: center;
+}
+
+
+.logo{
+width: 75px;
+height:75px;
+display:block;
+margin:20px auto;
+}
+
+
+.Our-Services{
+display: flex;
+justify-content: center;
+}
+
+.Contact{
+background-color: black;
+
+
+
+}
+
+.servicebody{ 
+background-color: black;
+
+}
+
+
+@media(max-width: 768px) {
+.navbar1 {
+flex-direction: column;
+align-items: center;}
+}
+
+@media(max-width: 768px) {
+.navbar2 {
+flex-direction: column;
+align-items: center;}
+}
+
+@media(max-width: 768px) {
+.navbar3 {
+flex-direction: column;
+align-items: center;}
+}
+
+.navbar3,
+.navbar2,
+.navbar1{ 
+
+display:flex;
+justify-content:center;
+gap:20px;
+
+}

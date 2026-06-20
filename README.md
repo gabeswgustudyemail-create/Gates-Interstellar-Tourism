@@ -1,0 +1,1 @@
+This is a multi page website I made during the start of my Western Governors University Web Development class where I had to make a multi page fictional website using Javascript, HTML, and CSS.    Since then I have moved on to other classes but I have continuously kept the focuse on my Web Development skills.    Thank you for taking the time to see my project
